@@ -523,7 +523,7 @@
                         "service docker enable \n",
                         "service docker start \n",
                         "container_id=$(sudo docker run -p 80:80 --rm --detach httpd) \n",
-                        "sudo docker exec -d $container_id /bin/sh -c 'apt -y update && apt install -y git && cd /tmp && git clone https://github.com/nileshsinghrajput/adhoc-shared.git && cp -rf adhoc-shared/index.html /usr/local/apache2/htdocs/index.html' \n",
+                        "sudo docker exec -d $container_id /bin/sh -c 'apt -y update && apt install -y git && cd /tmp && git clone https://github.com/nileshthedev/adhoc-shared.git && cp -rf adhoc-shared/index.html /usr/local/apache2/htdocs/index.html' \n",
                         "sudo echo 'Step 3: Finished setting up the reverse proxy and the static site should be up and running now' >> /tmp/user-data-log.log \n",
                         "\n"
                     ]
